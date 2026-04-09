@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c \"import html.parser; print\\('html.parser OK'\\)\")",
+      "Bash(python3 -c \"import urllib.request; print\\('urllib OK'\\)\")",
+      "Bash(python3 -c \"import re; print\\('re OK'\\)\")",
+      "Bash(python3 -c \"import concurrent.futures; print\\('concurrent.futures OK'\\)\")"
+    ]
+  }
+}
